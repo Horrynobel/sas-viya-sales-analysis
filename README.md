@@ -1,65 +1,100 @@
-## Tableaux de bord et réalisations
+# Analyse des performances commerciales avec SAS Viya
 
-### 1. Analyse des performances commerciales mondiales
+**Projet académique | Business Intelligence & Data Analytics**
 
-![Tableau de bord des ventes mondiales](screenshots/01_ventes_mondiales.png)
+**Auteur :** Horry Nobel Muhizi  
+**Formation :** MSc Applied Data Analytics  
+**Établissement :** DSTI School of Engineering  
+**Outil :** SAS Viya Visual Analytics  
+**Jeu de données :** Insight Toy Demo
 
-**Objectif :** comparer les performances commerciales par continent.
+## Présentation du projet
 
-**Réalisations :**
+Ce projet a été réalisé dans le cadre de ma formation en Data Analytics à DSTI School of Engineering.
+
+L'objectif était d'exploiter les fonctionnalités de SAS Viya Visual Analytics pour analyser les performances commerciales, étudier les tendances des ventes et concevoir des tableaux de bord permettant de présenter les résultats de manière claire et structurée.
+
+## Objectifs de l'analyse
+
+Le projet répond à cinq problématiques :
+
+1. Comparer les performances commerciales entre continents.
+2. Analyser l'évolution mensuelle des ventes et visualiser les prévisions sur 12 mois.
+3. Comparer les ventes des différents pays européens.
+4. Identifier les deux mois présentant les plus faibles ventes en France en 2004.
+5. Concevoir un rapport Business Intelligence regroupant les principaux indicateurs commerciaux.
+
+## Méthodologie et réalisations
+
+### 1. Analyse des ventes mondiales
+
+- Agrégation des ventes par continent.
 - Création d'un graphique à barres horizontales.
-- Configuration d'une jauge pour suivre les ventes.
-- Comparaison des indicateurs entre continents.
+- Configuration d'une jauge de performance.
+- Utilisation de règles d'affichage conditionnelles.
 
-**Résultat :** l'Amérique du Nord présente la valeur de ventes la plus élevée, avec environ 24,2 millions.
+**Résultat :** L'Amérique du Nord présente la valeur de ventes la plus élevée, avec environ 24,2 millions, contre 5,7 millions pour l'Europe.
 
-**Compétences :** SAS Viya, Business Intelligence, KPI, visualisation de données.
+### 2. Analyse des tendances et prévisions
 
----
+- Visualisation de l'évolution historique des ventes.
+- Utilisation des fonctionnalités de prévision de SAS Viya.
+- Configuration d'un contrôle de sélection par pays.
+- Analyse des variations temporelles.
 
-### 2. Analyse comparative des marchés européens
+**Résultat :** Visualisation des tendances historiques et des prévisions commerciales afin de faciliter le suivi des performances.
 
-![Comparaison des ventes européennes](screenshots/02_analyse_europeenne.png)
+### 3. Analyse comparative des marchés européens
 
-**Objectif :** comparer les performances commerciales de sept pays européens.
+- Filtrage des données par pays.
+- Création de graphiques comparatifs.
+- Utilisation d'un tableau croisé.
+- Classement des pays selon leurs ventes.
 
-**Réalisations :**
-- Création de trois types de graphiques.
-- Comparaison des valeurs commerciales.
-- Application de filtres géographiques.
+**Résultat :** Parmi les sept pays étudiés, l'Espagne présente la valeur de ventes la plus élevée, avec environ 1,56 million.
 
-**Résultat :** l'Espagne présente les ventes les plus élevées parmi les pays étudiés, avec environ 1,56 million.
+### 4. Analyse mensuelle des ventes en France
 
-**Compétences :** analyse comparative, segmentation géographique, Data Visualization.
-
----
-
-### 3. Analyse mensuelle des ventes françaises
-
-![Analyse des ventes françaises](screenshots/03_analyse_france.png)
-
-**Objectif :** identifier les deux mois présentant les plus faibles ventes en France en 2004.
-
-**Réalisations :**
 - Filtrage des données sur la France.
-- Analyse de janvier à décembre 2004.
+- Analyse des ventes entre janvier et décembre 2004.
+- Création d'un graphique chronologique.
 - Identification des périodes de faibles ventes.
 
-**Résultat :** janvier et février présentent les niveaux de ventes les plus faibles.
+**Résultat :** Janvier et février 2004 présentent les plus faibles niveaux de ventes.
 
-**Compétences :** analyse temporelle, filtrage des données, interprétation des tendances.
+### 5. Conception du rapport Business Intelligence
 
----
+- Organisation du rapport en plusieurs pages.
+- Création de visualisations adaptées aux indicateurs.
+- Configuration de filtres géographiques et temporels.
+- Exportation du rapport au format PDF.
 
-### 4. Analyse des tendances commerciales
+## Compétences mobilisées
 
-![Analyse des tendances de ventes](screenshots/04_tendances_ventes.png)
+### Compétences techniques
+- SAS Viya Visual Analytics
+- Business Intelligence
+- Data Visualization
+- Conception de tableaux de bord
+- Analyse exploratoire des données
+- Suivi des KPI
+- Analyse de séries temporelles
+- Visualisation des prévisions
+- Configuration de filtres interactifs
 
-**Objectif :** analyser l'évolution des ventes et explorer les tendances par pays.
+### Compétences analytiques
+- Analyse des performances commerciales
+- Comparaison géographique
+- Identification des tendances
+- Interprétation des indicateurs
+- Reporting et communication des résultats
 
-**Réalisations :**
-- Création d'une courbe chronologique.
-- Utilisation d'un contrôle de sélection par pays.
-- Analyse des fluctuations des ventes.
+## Conclusion
 
-**Compétences :** analyse de séries temporelles, visualisation des données, filtres interactifs.
+Ce projet m'a permis de mettre en pratique les principes de la Business Intelligence et de développer mes compétences en analyse et visualisation de données.
+
+Il illustre ma capacité à transformer des questions commerciales en analyses structurées et à présenter les résultats sous forme de tableaux de bord compréhensibles.
+
+## Rapport du projet
+
+Le rapport PDF contenant les visualisations et les résultats est disponible dans ce dépôt sous le nom **Exercise 40.pdf**.
