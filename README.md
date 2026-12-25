@@ -1,32 +1,65 @@
-## Tableaux de bord réalisés
+## Tableaux de bord et réalisations
 
-### 1. Analyse des ventes mondiales
+### 1. Analyse des performances commerciales mondiales
 
-![Analyse des ventes mondiales](screenshots/01_ventes_mondiales.png)
+![Tableau de bord des ventes mondiales](screenshots/01_ventes_mondiales.png)
 
-**Compétences :** analyse géographique, suivi des KPI,
-création de graphiques et configuration d'une jauge.
+**Objectif :** comparer les performances commerciales par continent.
 
-### 2. Analyse comparative des ventes européennes
+**Réalisations :**
+- Création d'un graphique à barres horizontales.
+- Configuration d'une jauge pour suivre les ventes.
+- Comparaison des indicateurs entre continents.
 
-![Analyse des ventes européennes](screenshots/02_analyse_europeenne.png)
+**Résultat :** l'Amérique du Nord présente la valeur de ventes la plus élevée, avec environ 24,2 millions.
 
-**Compétences :** comparaison géographique,
-visualisation des données, graphiques à barres,
-treemap et diagramme en anneau.
+**Compétences :** SAS Viya, Business Intelligence, KPI, visualisation de données.
+
+---
+
+### 2. Analyse comparative des marchés européens
+
+![Comparaison des ventes européennes](screenshots/02_analyse_europeenne.png)
+
+**Objectif :** comparer les performances commerciales de sept pays européens.
+
+**Réalisations :**
+- Création de trois types de graphiques.
+- Comparaison des valeurs commerciales.
+- Application de filtres géographiques.
+
+**Résultat :** l'Espagne présente les ventes les plus élevées parmi les pays étudiés, avec environ 1,56 million.
+
+**Compétences :** analyse comparative, segmentation géographique, Data Visualization.
+
+---
 
 ### 3. Analyse mensuelle des ventes françaises
 
-![Analyse des ventes en France](screenshots/03_analyse_france.png)
+![Analyse des ventes françaises](screenshots/03_analyse_france.png)
 
-**Compétences :** analyse temporelle,
-filtrage géographique et identification des périodes
-de faibles ventes.
+**Objectif :** identifier les deux mois présentant les plus faibles ventes en France en 2004.
+
+**Réalisations :**
+- Filtrage des données sur la France.
+- Analyse de janvier à décembre 2004.
+- Identification des périodes de faibles ventes.
+
+**Résultat :** janvier et février présentent les niveaux de ventes les plus faibles.
+
+**Compétences :** analyse temporelle, filtrage des données, interprétation des tendances.
+
+---
 
 ### 4. Analyse des tendances commerciales
 
-![Analyse des tendances](screenshots/04_tendances_ventes.png)
+![Analyse des tendances de ventes](screenshots/04_tendances_ventes.png)
 
-**Compétences :** analyse de séries temporelles,
-visualisation des tendances et utilisation
-d'un contrôle de sélection par pays.
+**Objectif :** analyser l'évolution des ventes et explorer les tendances par pays.
+
+**Réalisations :**
+- Création d'une courbe chronologique.
+- Utilisation d'un contrôle de sélection par pays.
+- Analyse des fluctuations des ventes.
+
+**Compétences :** analyse de séries temporelles, visualisation des données, filtres interactifs.
